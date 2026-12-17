@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin sign-in and content management dashboard for AgroEco-INSIGHTS.">
+  <title>Admin | AgroEco-INSIGHTS</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <section class="login-screen" id="login-screen">
+    <a class="login-brand" href="index.html" aria-label="Back to the website">AgroEco-<span>INSIGHTS</span></a>
+    <form class="login-card" id="login-form">
+      <p class="eyebrow">ADMIN WORKSPACE</p>
+      <h1>Welcome back</h1>
+      <p class="login-intro">Sign in to manage reports and posts.</p>
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" placeholder="Enter your username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+      <p class="login-error" id="login-error" role="alert" aria-live="polite"></p>
+      <button class="primary-button login-button" type="submit">Sign in</button>
+      <p class="demo-note"><strong>Demo only:</strong> use <code>admin</code> / <code>agroeco-demo</code>. This static-page sign-in is not secure and must not be used for real accounts.</p>
+      <a class="back-link" href="index.html">← Back to website</a>
+    </form>
+  </section>
+
+  <div class="dashboard" id="dashboard" hidden>
+    <header class="topbar">
+      <a class="dashboard-brand" href="index.html">AgroEco-<span>INSIGHTS</span></a>
+      <div class="topbar-actions">
+        <a href="index.html" target="_blank" rel="noreferrer">View site ↗</a>
+        <button class="text-button" id="sign-out" type="button">Sign out</button>
+      </div>
+    </header>
+    <div class="workspace">
+      <aside class="sidebar">
+        <p class="sidebar-label">WORKSPACE</p>
+        <button class="side-link selected" type="button" data-view="overview">▦ <span>Dashboard</span></button>
+        <button class="side-link" type="button" data-view="create">＋ <span>Create new post</span></button>
+        <button class="side-link" type="button" data-view="posts">▤ <span>Manage posts</span></button>
+        <div class="sidebar-user">Administrator <small>Single admin · demo</small></div>
+      </aside>
+
+      <main class="main-content">
+        <section class="view-panel" id="overview-view">
+          <div class="page-heading">
+            <div><p class="eyebrow">CONTENT MANAGEMENT</p><h1>Dashboard</h1></div>
+            <button class="primary-button" type="button" data-go="create">＋ New post</button>
+          </div>
+          <div class="stats-grid" aria-label="Content statistics">
+            <article class="stat-card"><p>TOTAL POSTS</p><strong id="total-count">0</strong></article>
+            <article class="stat-card"><p>PUBLISHED</p><strong id="published-count">0</strong></article>
+            <article class="stat-card"><p>DRAFTS</p><strong id="draft-count">0</strong></article>
+            <article class="stat-card"><p>VIEWS</p><strong>0</strong></article>
+          </div>
+          <div class="content-card quick-create" id="create-post">
+            <div class="card-heading"><div><h2>Create new post</h2><p>Add information, a picture, and a downloadable report file.</p></div></div>
+            <form id="post-form">
+              <label for="post-title">Post title</label>
+              <input id="post-title" name="title" placeholder="Enter a clear report title" required>
+              <label for="post-description">Description / post information</label>
+              <textarea id="post-description" name="description" rows="5" placeholder="Write the post content..." required></textarea>
+              <div class="form-grid">
+                <div><label for="image-file">Choose picture <span class="optional">(optional)</span></label><input id="image-file" name="imageFile" type="file" accept="image/jpeg,image/png,image/gif,image/webp,image/bmp,image/avif,.jpg,.jpeg,.png,.gif,.webp,.bmp,.avif"></div>
+                <div><label for="report-file">Choose PDF report <span class="optional">(optional)</span></label><input id="report-file" name="reportFile" type="file" accept="application/pdf,.pdf"></div>
+              </div>
+              <div class="form-footer">
+                <p class="storage-note">Posts are saved in this browser only.</p>
+                <div class="form-actions">
+                  <button class="secondary-button" type="submit" name="status" value="draft">Save draft</button>
+                  <button class="primary-button" type="submit" name="status" value="published">Publish post</button>
+                </div>
+              </div>
+              <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="content-card posts-card" id="manage-posts">
+            <div class="card-heading"><div><h2>Manage posts</h2><p>Posts and uploaded files saved in this browser.</p></div></div>
+            <div id="post-list" class="post-list"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

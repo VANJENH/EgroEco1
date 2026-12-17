@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact AgrEco Insights about agroecology research, field surveys, and community training in Cambodia.">
+  <title>Contact Us | AgroEco-INSIGHTS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body class="contact-page" id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="AgrEco Insights home">
+      <img class="brand-logo" src="Photo/AgroEco_logoweb.png" alt="AgrEco Insights logo">
+      <span class="brand-name">AgroEco<small>Insights</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#vision">Vision &amp; Mission</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#our-report">Our Report</a>
+      <a href="index.html#project">Project</a>
+      <a href="index.html#team">Our Team</a>
+      <a href="contact.html#contact" aria-current="page">Contact Us</a>
+      <a href="admin.html" class="nav-cta">Sing Up</a>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-content" aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact us</h1>
+      <p class="contact-intro">Contact us about anything related to our company or services.</p>
+      <form class="contact-form" action="mailto:tambongbat713@gmail.com" method="post" enctype="text/plain">
+        <div class="contact-honeypot" aria-hidden="true">
+          <label for="contact-website">Website</label>
+          <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="contact-field">
+          <label for="contact-name">Name <span>*</span></label>
+          <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="120" required>
+        </div>
+        <div class="contact-field">
+          <label for="contact-phone">Phone Number</label>
+          <input id="contact-phone" name="phone" type="tel" placeholder="+855" autocomplete="tel" maxlength="40">
+        </div>
+        <div class="contact-field">
+          <label for="contact-email">Email <span>*</span></label>
+          <input id="contact-email" name="email" type="email" placeholder="example@mail.com" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="contact-field">
+          <label for="contact-company">Company</label>
+          <input id="contact-company" name="company" type="text" placeholder="Your organization" autocomplete="organization" maxlength="120">
+        </div>
+        <div class="contact-field contact-field-full">
+          <label for="contact-subject">Subject <span>*</span></label>
+          <input id="contact-subject" name="subject" type="text" placeholder="Describe your request" maxlength="150" required>
+        </div>
+        <div class="contact-field contact-field-full">
+          <label for="contact-message">Message <span>*</span></label>
+          <textarea id="contact-message" name="message" placeholder="Write down your message" rows="6" maxlength="5000" required></textarea>
+          <small>We typically respond within 1-2 business days.</small>
+        </div>
+        <div class="contact-submit">
+          <button type="submit">Send Message</button>
+        </div>
+        <p class="contact-status">Submitting opens your email app. Review and press Send to email tambongbat713@gmail.com.</p>
+      </form>
+    </section>
+    <!-- <div class="contact-photo"> -->
+      <!-- <img src="Photo/DataCollection.jpg" alt="AgrEco Insights team members meeting with a community member"> -->
+    <!-- </div> -->
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html#home">
+          <img class="brand-logo" src="Photo/AgroEco_logoweb.png" alt="AgrEco Insights logo">
+          <span class="brand-name">AgroEco-Insights</span>
+        </a>
+        <p>Promoting sustainable agricultural development and<br>climate resilience across Cambodia through reliable<br>research, data, and community training.</p>
+      </div>
+      <div class="footer-col footer-explore">
+        <p class="footer-title">EXPLORE</p>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#our-report">Report</a>
+        <a href="index.html#project">Project</a>
+      </div>
+      <div class="footer-col footer-contact-info">
+        <p class="footer-title">CONTACT INFORMATION</p>
+        <a href="mailto:agroecoinsights@gmail.com">agroecoinsights@gmail.com</a>
+        <a href="tel:+855885105920">+855 88 5105 920</a>
+      </div>
+      <div class="footer-actions">
+        <a class="footer-contact" href="mailto:agroecoinsights@gmail.com">Contact Us</a>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://web.facebook.com/profile.php?id=61578102870394&amp;sk=followers" aria-label="Facebook" target="_blank" rel="noopener noreferrer">f</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> AgroEco-Insights. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
